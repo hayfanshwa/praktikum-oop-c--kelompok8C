@@ -75,3 +75,12 @@ Constructor `AlatLaboratorium(string nama, string kategori, int jumlah)` digunak
 - Agung Widya Navanto: Integrator, membuat `main.cpp`.
 - Vina Deby Oktavia: Tester, melakukan pengujian dan debugging.
 - Hayfa Nashwa Khirani: Dokumentator, menyusun README dan class diagram.
+
+## Screenshot Output Program
+### 1. Menambahkan Alat
+![Output Tambah Alat](docs/screenshot/output-tambah-alat-1.png) 
+![Output Tambah Alat](docs/screenshot/output-tambah-alat-2.png) 
+### 2. Menambahkan dan Mengurangi Stok
+![Output Update Stok](docs/screenshot/output-update-stok.png)
+### 3. Menampilkan Daftar Alat
+![Output Daftar Alat](docs/screenshot/output-daftar-alat.png)
