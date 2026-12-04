@@ -78,9 +78,12 @@ Constructor `AlatLaboratorium(string nama, string kategori, int jumlah)` digunak
 
 ## Screenshot Output Program
 ### 1. Menambahkan Alat
-![Output Tambah Alat](docs/screenshot/output-tambah-alat-1.png) 
-![Output Tambah Alat](docs/screenshot/output-tambah-alat-2.png) 
+![Output Tambah Alat](docs/screenshot/output-tambah-alat-1.png)  
 ### 2. Menambahkan dan Mengurangi Stok
-![Output Update Stok](docs/screenshot/output-update-stok.png)
+![Output Update Stok](docs/screenshot/output-tambah-jumlah-alat.png)
+![Output Update Stok](docs/screenshot/output-kurangi-jumlah-alat.png)
 ### 3. Menampilkan Daftar Alat
-![Output Daftar Alat](docs/screenshot/output-daftar-alat.png)
+![Output Daftar Alat](docs/screenshot/output-tampilkan-semua-alat-1.png)
+![Output Daftar Alat](docs/screenshot/output-tampilkan-semua-alat-2.png)
+### 4. Keluar
+![Output Keluar](docs/screenshot/output-keluar.png)
