@@ -70,9 +70,8 @@ Constructor `AlatLaboratorium(string nama, string kategori, int jumlah)` digunak
 7. Coba tambahkan alat dengan nama yang sudah terdaftar. Program seharusnya menolak data duplikat.
 
 ## Pembagian Peran Kelompok
-Sesuaikan dengan pembagian peran pada modul:
-- Anggota A: Lead Programmer, membuat `AlatLaboratorium.hpp`.
-- Anggota B: Implementer, membuat `AlatLaboratorium.cpp`.
-- Anggota C: Integrator, membuat `main.cpp`.
-- Anggota D: Tester, melakukan pengujian dan debugging.
-- Anggota E: Dokumentator, menyusun README dan class diagram.
+- Hanif Mova Rabih: Lead Programmer, membuat `AlatLaboratorium.hpp`.
+- Arum Risalatul Amal: Implementer, membuat `AlatLaboratorium.cpp`.
+- Agung Widya Navanto: Integrator, membuat `main.cpp`.
+- Vina Deby Oktavia: Tester, melakukan pengujian dan debugging.
+- Hayfa Nashwa Khirani: Dokumentator, menyusun README dan class diagram.
